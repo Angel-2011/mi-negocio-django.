@@ -2,8 +2,266 @@
     --color-primary: #8B451F;
     --color-secondary: #E5A642;
     --color-bg: #F8F3E8;
-
     --color-text: #493323;
+
+    --color-success: #526B45;
+    --color-danger: #B83227;
+    --color-white: #FFFFFF;
+    --color-border: #E8DCC8;
+
     --radius: 8px;
     --space: 1rem;
+}
+
+/* 2. ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* 3. ENCABEZADO */
+header {
+    background: var(--color-primary);
+    color: var(--color-white);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: var(--color-secondary);
+    font-size: 22px;
+}
+
+/* 4. MENU DE NAVEGACION */
+header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: var(--color-secondary);
+}
+
+/* 5. CONTENEDOR */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* 6. TARJETAS */
+.card {
+    background: var(--color-white);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(80, 45, 20, 0.12);
+    margin-bottom: 20px;
+    border-left: 5px solid var(--color-secondary);
+}
+
+/* 7. BOTONES */
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 2px;
+}
+
+.btn-primary {
+    background: var(--color-primary);
+}
+
+.btn-success {
+    background: var(--color-success);
+}
+
+.btn-danger {
+    background: var(--color-danger);
+}
+
+.btn-warning {
+    background: var(--color-secondary);
+    color: var(--color-text);
+}
+
+.btn-secondary {
+    background: #786858;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* 8. TABLAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: var(--color-white);
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+}
+
+th {
+    background: #EEDFC5;
+    color: var(--color-primary);
+}
+
+tr:hover {
+    background: #FCF7ED;
+}
+
+/* 9. FORMULARIOS */
+.form-control {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #D8C5A9;
+    border-radius: var(--radius);
+    font-size: 14px;
+    background: var(--color-white);
+}
+
+.form-control:focus {
+    outline: 2px solid var(--color-secondary);
+}
+
+form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 4px;
+    color: var(--color-primary);
+}
+
+form p {
+    margin-bottom: 12px;
+}
+
+.form-check-input {
+    margin-right: 8px;
+}
+
+/* 10. MENSAJES */
+.messages {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.messages li {
+    padding: 10px;
+    border-radius: var(--radius);
+    margin-bottom: 8px;
+}
+
+.messages .success {
+    background: #DCEAD5;
+    color: #31552D;
+}
+
+.messages .error {
+    background: #FCE1DC;
+    color: #991B1B;
+}
+
+/* 11. PIE DE PAGINA */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #786858;
+    font-size: 13px;
+}
+
+/* 12. DISEÑO RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    header nav a {
+        margin: 5px;
+    }
+
+    .container {
+        padding: 0 12px;
+        margin: 15px auto;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .btn {
+        margin: 5px 2px;
+    }
+
+    footer {
+        padding: 15px;
+    }
+}
+
+/* 13. PANTALLAS PEQUEÑAS */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 19px;
+    }
+
+    header nav {
+        flex-direction: column;
+    }
+
+    header nav a {
+        margin: 5px 0;
+    }
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .card {
+        padding: 12px;
+    }
 }
